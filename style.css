@@ -1,0 +1,82 @@
+h1 {
+  color: brown;
+  text-align: center;
+  background: white;
+  border-radius: 10px;
+  border: 2px solid #d97ab6;
+}
+
+h2 {
+  color: brown;
+
+}
+.title-with-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  background: white;
+  border: 3px solid #d97ab6;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  color: brown;
+  letter-spacing: 1px;
+}
+
+body {background-color: lightpink;}
+p {
+  font-family: "Times New Roman", serif;
+}
+
+img{
+  border-radius: 10px;
+  border: 2px solid rosybrown;
+}
+.profile_container{
+  display: flex;
+  gap: 5px;
+}
+.brissa{
+  width: 40px;
+  height:40px;
+  border-radius: 50%;
+}
+.images{
+  width: 100%;
+  height:200px;
+}
+.chocolate{
+  width: 200px;
+  height:200px;
+}
+.sugar{
+  width: 300px;
+  height:200px;
+}
+.eggs{
+  width: 350px;
+  height:200px;
+}
+.method {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px;
+}
+
+.ingredients { 
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #d97ab6;
+}
+
+.steps {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #d97ab6;
+}
